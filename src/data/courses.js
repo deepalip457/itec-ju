@@ -1,0 +1,281 @@
+import {
+  BarChart3,
+  Box,
+  BrainCircuit,
+  Code2,
+  Megaphone,
+  PanelsTopLeft,
+  Palette,
+  Presentation,
+  ShieldCheck,
+  Video,
+} from "lucide-react";
+
+export const courses = [
+  {
+    slug: "3d-animation-vfx",
+    title: "3D Animation & VFX",
+    category: "Design",
+    icon: Box,
+    color: "violet",
+    artLabel: "CREATE IN 3D",
+    description:
+      "Bring ideas to life with 3D modelling, animation, compositing, visual effects and motion graphics.",
+    overview:
+      "Explore the creative pipeline from building 3D objects and animated scenes to compositing visual effects and motion graphics.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "3D modelling",
+      "Animation",
+      "Compositing & VFX",
+      "Motion graphics",
+    ],
+    tools: ["Blender", "Adobe After Effects", "3D and compositing workflows"],
+    projects: [
+      "Model and render a simple product scene",
+      "Create a short animated sequence with composited effects",
+    ],
+    careers: ["3D artist", "Motion graphics artist", "VFX production assistant"],
+  },
+  {
+    slug: "video-editing",
+    title: "Video Editing",
+    category: "Design",
+    icon: Video,
+    color: "blue",
+    artLabel: "FRAME BY FRAME",
+    description:
+      "Shape compelling stories with professional editing, reels, transitions, colour grading and storytelling.",
+    overview:
+      "Learn to turn raw footage into polished stories, from short social reels to cinematic edits, using a clear post-production workflow.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "Professional editing",
+      "Reels creation",
+      "Transitions",
+      "Colour grading",
+      "Storytelling",
+    ],
+    tools: ["Adobe Premiere Pro", "DaVinci Resolve", "CapCut"],
+    projects: [
+      "Edit a short-form social reel",
+      "Create a cinematic sequence with sound and colour",
+    ],
+    careers: ["Video editor", "Social media video creator", "Post-production assistant"],
+  },
+  {
+    slug: "graphic-designing",
+    title: "Graphic Designing",
+    category: "Design",
+    icon: Palette,
+    color: "pink",
+    artLabel: "MAKE IT VISUAL",
+    description:
+      "Create standout visual communication with Photoshop, Illustrator, CorelDRAW, branding and social creatives.",
+    overview:
+      "Build a foundation in visual communication and apply it to brand identities, logos, posters and digital content.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "Photoshop",
+      "Illustrator & CorelDRAW",
+      "Branding & logo design",
+      "Social media creatives",
+    ],
+    tools: ["Adobe Photoshop", "Adobe Illustrator", "CorelDRAW"],
+    projects: [
+      "Develop a logo and mini brand identity",
+      "Design a coordinated social media creative set",
+    ],
+    careers: ["Graphic designer", "Brand design assistant", "Social media designer"],
+  },
+  {
+    slug: "data-analytics",
+    title: "Data Analytics",
+    category: "Data",
+    icon: BarChart3,
+    color: "cyan",
+    artLabel: "INSIGHT FROM DATA",
+    description:
+      "Turn raw data into clear insights using Excel, SQL, Power BI, Tableau, Python and visualization.",
+    overview:
+      "Learn to prepare, explore and communicate data through spreadsheet analysis, queries, visualization and interactive dashboards.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "Excel & SQL",
+      "Power BI & Tableau",
+      "Python for analysis",
+      "Data visualization",
+    ],
+    tools: ["Microsoft Excel", "SQL", "Power BI", "Tableau", "Python"],
+    projects: [
+      "Clean and analyse a structured dataset",
+      "Build an interactive dashboard and present its findings",
+    ],
+    careers: ["Junior data analyst", "Reporting assistant", "Business intelligence trainee"],
+  },
+  {
+    slug: "digital-marketing",
+    title: "Digital Marketing",
+    category: "Business",
+    icon: Megaphone,
+    color: "orange",
+    artLabel: "GROW ONLINE",
+    description:
+      "Build practical marketing skills across SEO, social media, Google Ads, content and performance marketing.",
+    overview:
+      "Discover how to plan digital campaigns, create useful content, reach audiences and evaluate performance with analytics.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "SEO",
+      "Social media marketing",
+      "Google Ads",
+      "Content marketing",
+      "Performance marketing",
+    ],
+    tools: ["Google Ads", "Google Analytics", "Meta Business Suite", "SEO toolsets"],
+    projects: [
+      "Create a campaign plan for a sample business",
+      "Review campaign metrics and propose improvements",
+    ],
+    careers: ["Digital marketing assistant", "SEO executive", "Social media coordinator"],
+  },
+  {
+    slug: "data-science",
+    title: "Data Science",
+    category: "Data",
+    icon: BrainCircuit,
+    color: "violet",
+    artLabel: "FIND THE PATTERN",
+    description:
+      "Explore Python, statistics, machine learning, data analysis and AI fundamentals.",
+    overview:
+      "Build a beginner-friendly foundation in analysing data and understanding how statistical and machine-learning methods can reveal patterns.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "Python",
+      "Statistics",
+      "Machine learning",
+      "Data analysis",
+      "AI fundamentals",
+    ],
+    tools: ["Python", "Jupyter Notebook", "pandas", "scikit-learn"],
+    projects: [
+      "Explore a dataset and communicate patterns with charts",
+      "Build a guided introductory machine-learning project",
+    ],
+    careers: ["Junior data science trainee", "Data analyst", "Machine learning project assistant"],
+  },
+  {
+    slug: "ms-office",
+    title: "MS Office",
+    category: "Business",
+    icon: Presentation,
+    color: "indigo",
+    artLabel: "WORK SMARTER",
+    description:
+      "Build everyday office confidence with Word, Excel, PowerPoint, Outlook and productive workflows.",
+    overview:
+      "Practise the essential documents, spreadsheets, presentations and email workflows used in modern office environments.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "MS Word",
+      "MS Excel",
+      "PowerPoint",
+      "Outlook",
+      "Office productivity",
+    ],
+    tools: ["Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint", "Microsoft Outlook"],
+    projects: [
+      "Prepare a formatted report and working spreadsheet",
+      "Build a clear presentation and organise a professional inbox",
+    ],
+    careers: ["Office assistant", "Administrative support assistant", "Data entry operator"],
+  },
+  {
+    slug: "programming-languages",
+    title: "Programming Languages",
+    category: "Technology",
+    icon: Code2,
+    color: "blue",
+    artLabel: "THINK IN CODE",
+    description:
+      "Learn programming fundamentals with C, C++, Java, Python and JavaScript through practical exercises.",
+    overview:
+      "Strengthen programming logic and problem-solving while getting an introduction to several widely used languages.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "C & C++",
+      "Java",
+      "Python",
+      "JavaScript",
+      "Programming fundamentals",
+    ],
+    tools: ["Visual Studio Code", "Language-specific development environments"],
+    projects: [
+      "Build small console programs to practise core logic",
+      "Create a simple interactive web page with JavaScript",
+    ],
+    careers: ["Junior developer trainee", "Programming support assistant", "QA trainee"],
+  },
+  {
+    slug: "cyber-security",
+    title: "Cyber Security",
+    category: "Technology",
+    icon: ShieldCheck,
+    color: "cyan",
+    artLabel: "SECURE BY DESIGN",
+    description:
+      "Build awareness of network security, ethical hacking fundamentals, cybersecurity concepts and threats.",
+    overview:
+      "Understand core security concepts, common risks and responsible practices for protecting information and networks.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly foundations",
+    skills: [
+      "Network security",
+      "Ethical hacking fundamentals",
+      "Cybersecurity concepts",
+      "Threat awareness",
+    ],
+    tools: ["Wireshark", "Windows Security", "Guided defensive lab environments"],
+    projects: [
+      "Create a personal and small-business security awareness checklist",
+      "Review sample network traffic in a guided defensive lab",
+    ],
+    careers: ["IT support specialist", "Security operations trainee", "Cybersecurity awareness assistant"],
+  },
+  {
+    slug: "ui-ux-design",
+    title: "UI/UX Design",
+    category: "Design",
+    icon: PanelsTopLeft,
+    color: "pink",
+    artLabel: "DESIGN FOR PEOPLE",
+    description:
+      "Design thoughtful digital experiences with user research, wireframing, prototyping and Figma.",
+    overview:
+      "Learn a user-centred design process that moves from understanding user needs to wireframes, prototypes and polished interfaces.",
+    duration: "Contact us for the current batch schedule",
+    level: "Beginner friendly",
+    skills: [
+      "User research",
+      "Wireframing",
+      "Prototyping",
+      "Figma",
+      "User interfaces & experience",
+    ],
+    tools: ["Figma", "FigJam", "Digital prototyping workflows"],
+    projects: [
+      "Map a user journey and sketch key wireframes",
+      "Prototype a responsive interface in Figma",
+    ],
+    careers: ["UI designer", "UX design assistant", "Product design trainee"],
+  },
+];
