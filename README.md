@@ -46,8 +46,8 @@ static host without server-side route rewrites.
 
 ## Important customisation before publishing
 
-1. Open `src/pages/Contact.jsx` and replace `WHATSAPP_NUMBER` with the institute's WhatsApp number in international format (digits only, including country code; for India use 91 followed by the number).
-2. Replace the placeholder phone and email in `src/components/Footer.jsx` and `src/pages/Contact.jsx`.
+1. Confirm `WHATSAPP_NUMBER` in `src/pages/Contact.jsx` is the institute's current WhatsApp number in international format (digits only, including country code; for India use 91 followed by the number).
+2. Confirm the contact details in `src/components/Footer.jsx` and `src/pages/Contact.jsx` are current.
 3. Confirm the course list, course duration, descriptions, address and social profile links in `src/data/courses.js`, `src/components/Footer.jsx` and `src/pages/Contact.jsx`.
 4. Replace the placeholder social links (`#instagram`, etc.) with the institute's real profile URLs.
 5. Add the official ITEC logo and real institute/student photographs if available.

@@ -39,11 +39,11 @@ export default function Footer() {
             <span>
               <MapPin size={15} /> Jodhpur, Rajasthan, India
             </span>
-            <a href="tel:+910000000000">
-              <Phone size={15} /> Add your phone number
+            <a href="tel:+919116091147">
+              <Phone size={15} /> +91 91160 91147
             </a>
-            <a href="mailto:hello@itec.example">
-              <Mail size={15} /> Add your email
+            <a href="mailto:iteceducationjodhpur@gmail.com">
+              <Mail size={15} /> iteceducationjodhpur@gmail.com
             </a>
           </div>
           <div className="footer-social">
