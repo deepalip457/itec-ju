@@ -37,7 +37,7 @@ export default function Footer() {
           <div className="footer-links">
             <strong>Get in touch</strong>
             <span>
-              <MapPin size={15} /> Jodhpur, Rajasthan, India
+              <MapPin size={15} /> D-179, Shankar Nagar, Pipli Chauraha, Pal Road, Jodhpur, 342001,gi Rajasthan, India
             </span>
             <a href="tel:+919116091147">
               <Phone size={15} /> +91 91160 91147
